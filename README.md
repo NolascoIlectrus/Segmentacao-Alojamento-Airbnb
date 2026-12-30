@@ -1,4 +1,4 @@
-# Sementação-alojamento-airbnb
+# Segmentacao-Alojamento-Airbnb
 
 Projecto de segmentação de alojamentos Airbnb em Berlim (Data Manipulation & ML).
 
